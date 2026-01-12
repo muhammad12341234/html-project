@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>National University of Pakistan (NUP) Islamabad</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+        }
+        header {
+            background-color: #0b3c5d;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+        }
+        header img {
+            height: 70px;
+            width: 70px;
+            margin-right: 15px;
+            border-radius: 50%;
+        }
+        nav {
+            background-color: #1d2731;
+            padding: 10px;
+            text-align: center;
+        }
+        nav button {
+            background-color: #0b3c5d;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        nav button:hover {
+            background-color: #328cc1;
+        }
+        .container {
+            padding: 20px;
+        }
+        section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #1d2731;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="C:\Users\M.Hassan\OneDrive\Desktop\web processing\nup logo.jpeg" alt="National University of Pakistan Logo">
+    <h1>National University of Pakistan (NUP) Islamabad</h1>
+</header>
+
+<nav>
+    <button onclick="showSection('about')">About Us</button>
+    <button onclick="showSection('subjects')">Subjects</button>
+    <button onclick="showSection('admission')">Admission</button>
+    <button onclick="savePage()">Save</button>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>The National University of Pakistan (NUP) Islamabad is a leading institution dedicated to excellence in education, research, and innovation.</p>
+    </section>
+
+    <section id="subjects" style="display:none;">
+        <h2>Subjects</h2>
+        <ul>
+            <li>Computer Science</li>
+            <li>Cyber Security</li>
+            <li>Engineering</li>
+            <li>Business Administration</li>
+            <li>Artificial Intelligence</li>
+        </ul>
+    </section>
+
+    <section id="admission" style="display:none;">
+        <h2>Admission</h2>
+        <p>Admissions are open for undergraduate and postgraduate programs. Please contact the admission office for details.</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2025 National University of Pakistan, Islamabad</p>
+</footer>
+
+<script>
+    function showSection(id) {
+        document.getElementById('about').style.display = 'none';
+        document.getElementById('subjects').style.display = 'none';
+        document.getElementById('admission').style.display = 'none';
+        document.getElementById(id).style.display = 'block';
+    }
+
+    function savePage() {
+        alert('Page saved (demo button). In real projects, saving requires backend code.');
+    }
+</script>
+
+</body>
+</html>
